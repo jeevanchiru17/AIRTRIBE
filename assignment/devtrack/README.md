@@ -6,7 +6,7 @@ A minimal Django backend for tracking engineering issues, like a stripped-down G
 
 ```bash
 git clone https://github.com/jeevanchiru17/AIRTRIBE.git
-cd AIRTRIBE/code/assignment/devtrack
+cd AIRTRIBE/assignment/devtrack
 python3 -m venv venv
 source venv/bin/activate        # Windows: venv\Scripts\activate
 pip install -r requirements.txt
