@@ -1,6 +1,3 @@
-from django.db import models
-
-# Create your models here.
 from abc import ABC, abstractmethod
 
 class BaseEntity(ABC):
@@ -39,10 +36,15 @@ class Issue(BaseEntity):
         self.status = status
         self.priority = priority
         self.reporter_id = reporter_id
-        pass
     def validate(self):
         # your validation here
-        pass
+        if not self.title:
+            raise ValueError('Title cannot be empty')
+        if self.status not in ['open','in_progress','resolved','closed']:
+            raise ValueError('Invalid Status')
+        if self.priority not in [ 'low', 'medium', 'high', 'critical']:
+            raise ValueError('Invalid priority')       
+            
     def describe(self):
         return f"{self.title} [{self.priority}]"
 
