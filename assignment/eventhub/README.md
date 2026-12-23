@@ -5,8 +5,8 @@ A backend API for event ticketing, built with Django and Django REST Framework. 
 ## How to run
 
 ```bash
-git clone <your-repo-url>
-cd eventhub
+git clone https://github.com/jeevanchiru17/AIRTRIBE.git
+cd AIRTRIBE/assignment/eventhub
 python3 -m venv venv
 source venv/bin/activate   # Windows: venv\Scripts\activate
 pip install -r requirements.txt
