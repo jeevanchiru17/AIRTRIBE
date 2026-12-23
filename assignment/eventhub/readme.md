@@ -50,4 +50,18 @@ The trade-off is that two users booking at the same moment could still oversell 
 
 ## Screenshots
 
-See the `screenshots/` folder for the successful reservation, overbooking failure and cancellation.
+### Create an event
+
+![Create an event](screenshots/create_event.png)
+
+### Successful reservation
+
+![Successful reservation](screenshots/reservation_success.png)
+
+### Overbooking failure
+
+![Overbooking failure](screenshots/overbooking_failure.png)
+
+### Cancel a reservation
+
+![Cancel a reservation](screenshots/cancel_reservation.png)
