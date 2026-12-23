@@ -44,7 +44,7 @@ The API runs at http://127.0.0.1:8000/api/
 
 ## Design decision
 
-Seats are deducted in the same `create()` method that saves the reservation. This keeps the booking logic in one place, so every reservation made through the API also updates the event's seat count.
+When someone books, the app takes the seats off the event and saves the booking together in one go. That way, the seat count stays in sync with the bookings.
 
 The trade-off is that two users booking at the same moment could still oversell an event. In production I would use `transaction.atomic()` with `select_for_update()` on a database such as PostgreSQL.
 
