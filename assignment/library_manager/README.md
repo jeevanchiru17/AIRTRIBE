@@ -5,7 +5,7 @@
 Requires Python 3.12 or later. No external packages are needed.
 
 ```bash
-python3 main.py        
+python3 main.py        # on Windows: python main.py
 ```
 
 ## Files
